@@ -12,7 +12,7 @@ A personal documentation repository of practical Linux system administration cas
 | # | Case Study | Key Topics | Distros Covered | Status |
 | :- | :--- | :--- | :--- | :---: |
 | 01 | [Task Automation with `atd` and `cron`](./01-atd-and-cron/README.md) | `systemd`, `at`, `atq`, `atrm`, `crontab`, I/O redirection | RHEL / Ubuntu | Completed |
-| 02 | [Firewall Management with `firewalld`](./02-firewalld-hardening/README.md) | Zones, runtime vs. permanent rules, services/ports, `ufw` conflict handling | RHEL & Ubuntu | In Progress |
+| 02 | [Firewall Management with `firewalld`](./02-firewalld-hardening/README.md) | Zones, runtime vs. permanent rules, services/ports, `ufw` conflict handling | RHEL & Ubuntu | Completed |
 
 ## How Each Lab Is Documented
 1. **Scenario & Objective** (summarized in my own words)
